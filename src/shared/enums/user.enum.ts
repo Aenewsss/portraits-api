@@ -1,0 +1,8 @@
+export enum UserRoleEnum {
+    ADMIN = 'ADMIN',
+    PRODUCT = 'PRODUCT',
+    TEMPLATER = 'TEMPLATER',
+    CUSTOMER = 'CUSTOMER',
+    VIEWER = 'VIEWER',
+    CONTENT_MANAGER = 'CONTENT_MANAGER',
+}
